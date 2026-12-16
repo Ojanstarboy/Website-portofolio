@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudioWeb - Jasa Pembuatan Website Profesional & Wedding</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="images.jpg" type="image/x-icon">
+</head>
+<!-- INI LETAK BACKGROUND UNTUK SEMUA HALAMAN (Dari atas sampai bawah) -->
+<body style="background-image: linear-gradient(rgba(34, 88, 150, 0.85), rgba(255, 255, 255, 0.85)), url('abstract-background-with-pink-purple-flowing-lines-design_1048-20364.avif'); background-size: cover; background-position: center; background-attachment: fixed;">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Studio<span>Web.</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#preview">Preview</a></li>
+                <li><a href="#harga">Harga</a></li>
+                <li><a href="#jadwal">Jadwal</a></li>
+                <li><a href="#order" class="nav-cta">Order Sekarang</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <span class="badge">Web Developer & UI Designer</span>
+            <h1>Wujudkan Website Impian Anda yang Cepat, Modern, & Siap Pakai</h1>
+            <p>Halo! Saya <strong>Fauzan</strong>, seorang Web Developer spesialis pembuatan <em>Website Undangan Pernikahan Digital</em> serta <em>Website Bisnis/Landing Page</em> dengan desain eksklusif dan performa tinggi.</p>
+            <div class="hero-buttons">
+                <a href="#order" class="btn btn-primary">Pesan Website Sekarang</a>
+                <a href="#preview" class="btn btn-outline">Lihat Hasil Karya</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Preview / Portofolio -->
+    <section id="preview" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Portofolio & Preview Karya</h2>
+                <p>Beberapa proyek website yang telah selesai dikerjakan untuk klien.</p>
+            </div>
+
+            <!-- Filter Kategori -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="wedding">Website Wedding</button>
+                <button class="filter-btn" data-filter="biasa">Website Biasa / Bisnis</button>
+            </div>
+
+            <!-- Grid Portofolio (Diisi otomatis dari data.js) -->
+            <div class="portfolio-grid" id="portfolioGrid"></div>
+        </div>
+    </section>
+
+    <!-- 3. List Harga (Pricing Section) -->
+    <section id="harga" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Paket & Daftar Harga</h2>
+                <p>Pilih paket pembuatan website sesuai kebutuhan acara atau bisnis Anda.</p>
+            </div>
+
+            <!-- Grid Harga (Diisi otomatis dari data.js) -->
+            <div class="pricing-grid" id="pricingGrid"></div>
+        </div>
+    </section>
+
+    <!-- 4. Kalender Ketersediaan Kuota -->
+    <section id="jadwal" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kalender Ketersediaan Kuota</h2>
+                <p>Cek tanggal deadline yang masih tersedia sebelum melakukan pemesanan.</p>
+            </div>
+
+            <div class="calendar-legend">
+                <div class="legend-item"><span class="dot available"></span> Slot Tersedia (Bisa Dipilih)</div>
+                <div class="legend-item"><span class="dot full"></span> Kuota Penuh</div>
+            </div>
+
+            <!-- Grid Kalender 2 Bulan (Diisi otomatis dari data.js) -->
+            <div class="calendars-wrapper" id="calendarsWrapper"></div>
+        </div>
+    </section>
+
+    <!-- 5. Menu Order -->
+    <section id="order" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Formulir Pemesanan</h2>
+                <p>Isi data di bawah ini untuk mengunci jadwal pengerjaan Anda.</p>
+            </div>
+
+            <div class="order-wrapper">
+                <form id="orderForm" class="order-form">
+                    <div class="form-group">
+                        <label for="clientName">Nama Pemesan </label>
+                        <input type="text" id="clientName" placeholder="Masukkan nama lengkap Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="deadlineDate">Tanggal Deadline (Hanya Tanggal Tersedia) </label>
+                        <select id="deadlineDate" required>
+                            <option value="">-- Pilih Tanggal Deadline --</option>
+                        </select>
+                        <small class="helper-text">*Tanggal yang berstatus Kuota Penuh tidak dapat dipilih.</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Opsi Website </label>
+                        <div class="radio-group">
+                            <label class="radio-card">
+                                <input type="radio" name="websiteType" value="Website Wedding" required>
+                                <span>Website Wedding</span>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="websiteType" value="Website Biasa (Bisnis/Landing Page)" required>
+                                <span>Website Biasa</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Catatan Tambahan (Opsional)</label>
+                        <textarea id="notes" rows="4" placeholder="Contoh: Tema warna sage green, nama domain yang diinginkan, atau referensi desain..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Order Sekarang</button>
+                </form>
+
+                <!-- Ringkasan Pesanan & Tombol WhatsApp (Muncul setelah submit) -->
+                <div id="orderSummary" class="order-summary hidden">
+                    <h3>Ringkasan Pesanan Anda</h3>
+                    <div class="summary-details" id="summaryDetails"></div>
+                    <p class="summary-note">Klik tombol di bawah untuk mengirim detail pesanan langsung ke WhatsApp saya agar segera diproses.</p>
+                    <a id="waButton" href="#" target="_blank" class="btn btn-wa btn-block">Lanjut ke WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 StudioWeb. Dibuat dengan sepenuh hati untuk kebutuhan digital Anda.</p>
+        </div>
+    </footer>
+
+    <!-- Panggil data.js terlebih dahulu sebelum script.js -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
