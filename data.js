@@ -17,7 +17,7 @@ const SITE_DATA = {
     // Kategori hanya ada dua: "wedding" atau "biasa"
     portfolios: [
         {
-            title: "Undangan Pernikahan Adit & Clara",
+            title: "Undangan Pernikahan Rafi & Nadira",
             category: "wedding",
             categoryLabel: "Website Wedding",
             image: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80",
