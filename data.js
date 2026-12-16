@@ -10,6 +10,7 @@ const SITE_DATA = {
     // Tanggal selain yang tertulis di sini otomatis berstatus "Slot Tersedia"
     bookedDates: [
         "2026-12-18",
+        "2026-12-19",
     ],
 
     // 3. Daftar Portofolio / Karya Anda
