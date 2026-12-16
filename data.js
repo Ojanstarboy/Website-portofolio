@@ -47,7 +47,7 @@ const SITE_DATA = {
             tag: "KATEGORI WEDDING",
             title: "Paket Website Wedding",
             title: "Start form",
-            price: "Rp 200.000",
+            price: "Rp 100.000",
             featured: true,
             orderType: "Website Wedding",
             features: [
@@ -63,7 +63,7 @@ const SITE_DATA = {
             tag: "KATEGORI BISNIS / UMUM",
             title: "Paket Website Biasa",
             title: "Start form",
-            price: "Rp 300.000",
+            price: "Rp 200.000",
             featured: false,
             orderType: "Website Biasa (Bisnis/Landing Page)",
             features: [
